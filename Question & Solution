@@ -1,0 +1,38 @@
+Ques:-
+
+The xFusionCorp Industries ML team is adopting DVC so that datasets and model files are versioned separately from code. Initialise DVC inside the existing Git repository at /root/code/fraud-detection/ and record the initialisation in Git.
+
+1. A Git repository already exists at /root/code/fraud-detection/ with an initial commit.
+
+2. Initialise DVC inside that repository so that the standard .dvc/ control directory and .dvcignore file are created alongside the existing Git working tree.
+
+3. Stage every file that DVC produces during initialisation, and record them in a new Git commit with the message Initialize DVC.
+
+Once initialisation is complete, the DVC extension will detect the new .dvc/ directory and surface the DVC TRACKED section in the EXPLORER panel together with a DVC indicator in the bottom status bar.
+
+
+
+
+Soln:-
+
+Step 1: Navigate to the repository
+
+cd /root/code/fraud-detection/
+
+
+
+Step 2: Initialise DVC (This creates the .dvc/ control directory and .dvcignore file)
+
+dvc init
+
+
+
+Step 3: Stage the new files (Add everything DVC generated to Git’s staging area)
+
+git add .dvc .dvcignore
+
+
+
+Step 4: Commit the changes
+
+git commit -m "Initialize DVC"
